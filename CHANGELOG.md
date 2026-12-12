@@ -1,3 +1,14 @@
+## 1.0.3 (2026-12-12)
+
+
+### 🩹 Fixes
+
+- **button:** update package scope to @alfabit-alura1226/button ([238a4ec](https://github.com/brennoluan/alfabit-monorepo-angular2/commit/238a4ec))
+
+### ❤️  Thank You
+
+- brenno luan
+
 ## 1.0.2 (2026-12-12)
 
 
