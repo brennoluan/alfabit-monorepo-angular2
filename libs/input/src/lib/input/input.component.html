@@ -1,1 +1,10 @@
-<p>input works!</p>
+<div [class]="getContainerClasses()">
+    @if(label) {
+        <label [for]="id" class="label">{{label}}</label>
+    }
+    @if (!multiline) {
+        <input type="text" class="input" [id]="id" placeholder="text" [disabled]="disabled" />
+    } @else {
+        <textarea class="input" [id]="id" placeholder="text" [disabled]="disabled"></textarea>
+    }
+</div>
